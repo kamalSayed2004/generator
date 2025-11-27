@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DevGenerators - Premium Developer Tools</title>
+    <meta
+      name="description"
+      content="A collection of premium generator tools for developers and designers."
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="css/fontawesome.css" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <!-- Sidebar Navigation -->
+      <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+          <div class="logo">
+            <i class="fa-solid fa-bolt"></i>
+            <span>DevGen</span>
+          </div>
+          <button id="sidebar-toggle" class="icon-btn mobile-only">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <ul class="nav-links">
+          <li class="nav-item active" data-target="home">
+            <a href="#"><i class="fa-solid fa-house"></i> <span>Home</span></a>
+          </li>
+          <li class="nav-category">Generators</li>
+          <li class="nav-item" data-target="password">
+            <a href="#"
+              ><i class="fa-solid fa-key"></i> <span>Password</span></a
+            >
+          </li>
+          <li class="nav-item" data-target="email">
+            <a href="#"
+              ><i class="fa-solid fa-envelope"></i> <span>Email</span></a
+            >
+          </li>
+          <li class="nav-item" data-target="colors">
+            <a href="#"
+              ><i class="fa-solid fa-palette"></i>
+              <span>Color Palettes</span></a
+            >
+          </li>
+          <li class="nav-item" data-target="username">
+            <a href="#"
+              ><i class="fa-solid fa-user-tag"></i> <span>Username</span></a
+            >
+          </li>
+          <li class="nav-item" data-target="gradients">
+            <a href="#"
+              ><i class="fa-solid fa-layer-group"></i> <span>Gradients</span></a
+            >
+          </li>
+          <li class="nav-item" data-target="phone">
+            <a href="#"
+              ><i class="fa-solid fa-phone"></i> <span>Phone Number</span></a
+            >
+          </li>
+          <li class="nav-item" data-target="random">
+            <a href="#"
+              ><i class="fa-solid fa-dice"></i> <span>Random Number</span></a
+            >
+          </li>
+          <li class="nav-item" data-target="csv">
+            <a href="#"
+              ><i class="fa-solid fa-file-csv"></i> <span>CSV Data</span></a
+            >
+          </li>
+          <li class="nav-item" data-target="qrcode">
+            <a href="#"
+              ><i class="fa-solid fa-qrcode"></i> <span>QR Code</span></a
+            >
+          </li>
+        </ul>
+      </nav>
+
+      <main class="main-content">
+        <header class="top-bar">
+          <button id="menu-btn" class="icon-btn mobile-only">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <h1 id="page-title">Dashboard</h1>
+          <div class="top-actions">
+            <a
+              href="https://github.com"
+              target="_blank"
+              class="icon-btn"
+              title="View on GitHub"
+            >
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+        </header>
+
+        <div id="content-area" class="content-wrapper">
+          <!-- Dynamic Content Loaded Here -->
+          <div class="welcome-screen">
+            <h2>Welcome to DevGen</h2>
+            <p>Select a tool from the sidebar to get started.</p>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- Scripts -->
+    <!-- QR Code Lib -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <!-- Main Logic -->
+    <script src="js/main.js" type="module"></script>
+  </body>
+</html>
